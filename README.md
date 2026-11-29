@@ -86,3 +86,15 @@ This project is published in the repository containing these files. To clone it:
 git clone https://github.com/omkumbhakarna6-cmd/Student-Record-Academic-Management-System.git
 cd Student-Record-Academic-Management-System
 ```
+
+
+## Version 3 – Modular Programming and Persistent Data Management
+
+The updated Version 3 project, prepared for the modular programming and file-handling assignment, is available in [`version-3/Student_Record_Academic_Management_System_V3/`](version-3/Student_Record_Academic_Management_System_V3/). It includes modular Python source code, JSON storage, tests, algorithms, flowcharts, pseudocode, function documentation and exception/testing reports.
+
+Run from that project folder:
+
+```bash
+python -m src.main
+python -m unittest discover -s tests -v
+```
